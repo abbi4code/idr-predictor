@@ -1,0 +1,75 @@
+{
+  "checkpoint": {
+    "path": "/Users/imexyyyyy/files/2026/AB/models/bilstm_best.pt",
+    "epoch": 6,
+    "val_loss_at_save": 0.7547269034876689
+  },
+  "test_set": {
+    "n_proteins": 30,
+    "n_residues": 29567,
+    "pct_disordered": 11.84
+  },
+  "bilstm": {
+    "per_residue": {
+      "threshold": 0.5,
+      "accuracy": 0.8344438055940745,
+      "precision": 0.39728653590915797,
+      "recall": 0.7692747001713307,
+      "f1": 0.5239716036176213,
+      "mcc": 0.47075392847973807,
+      "roc_auc": 0.859597294599025,
+      "pr_auc": 0.4880574805383544
+    },
+    "per_protein": {
+      "n_proteins": 30,
+      "f1_mean": 0.3263877541359002,
+      "f1_median": 0.23701642819289878,
+      "f1_min": 0.0,
+      "f1_max": 1.0
+    }
+  },
+  "logreg_baseline": {
+    "per_residue": {
+      "threshold": 0.5,
+      "accuracy": 0.6907701153312815,
+      "precision": 0.23881840911195482,
+      "recall": 0.7364363221016562,
+      "f1": 0.36067407873575275,
+      "mcc": 0.28257997691623293,
+      "roc_auc": 0.7806955998835665,
+      "pr_auc": 0.40616741612784424
+    },
+    "per_protein": {
+      "n_proteins": 30,
+      "f1_mean": 0.4319555872037216,
+      "f1_median": 0.4003537084116282,
+      "f1_min": 0.0,
+      "f1_max": 0.9369369369369369
+    }
+  },
+  "always_ordered_baseline": {
+    "threshold": 0.5,
+    "accuracy": 0.8815571414076504,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "mcc": 0.0,
+    "roc_auc": 0.5,
+    "pr_auc": 0.11844285859234958
+  },
+  "always_disordered_baseline": {
+    "threshold": 0.5,
+    "accuracy": 0.11844285859234958,
+    "precision": 0.11844285859234958,
+    "recall": 1.0,
+    "f1": 0.2117995705948169,
+    "mcc": 0.0,
+    "roc_auc": 0.5,
+    "pr_auc": 0.11844285859234958
+  },
+  "example_proteins": {
+    "low_disorder": "P26662",
+    "median_disorder": "P03040",
+    "high_disorder": "P0C1C7"
+  }
+}

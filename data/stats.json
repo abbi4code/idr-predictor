@@ -1,0 +1,24 @@
+{
+  "raw_rows": 1470,
+  "rows_after_dedup": 685,
+  "unique_uniprot_ids_in_xlsx": 230,
+  "proteins_kept": 230,
+  "api_failures": [],
+  "total_residues": 222886,
+  "total_disordered_residues": 23288,
+  "pct_disordered_overall": 10.45,
+  "protein_length": {
+    "min": 53,
+    "median": 453,
+    "mean": 969.1,
+    "max": 7096
+  },
+  "idrs_per_protein": {
+    "min": 1,
+    "median": 2,
+    "mean": 3.0,
+    "max": 32
+  },
+  "idrs_unplaceable_total": 0,
+  "proteins_with_any_missing_idr": 0
+}
