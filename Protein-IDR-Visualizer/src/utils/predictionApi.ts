@@ -1,7 +1,8 @@
 
 import axios from 'axios';
 
-export const PREDICTION_API_URL = 'http://localhost:8000';
+export const PREDICTION_API_URL =
+  import.meta.env.VITE_PREDICTION_API_URL ?? 'http://localhost:8000';
 
 export interface ModelInfo {
   architecture: string;
